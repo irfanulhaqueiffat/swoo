@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+.header {
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 40px;
+  font-size: 14px;
+  background: #f7f7f7;
+}
+
+.top-bar .left {
+  display: flex;
+  gap: 12px;
+}
+
+.badge {
+  background: #eee;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.top-bar .right {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  width: 40px;
+  height: 40px;
+  background: #32cd32;
+  border-radius: 50%;
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.icon {
+  width: 36px;
+  height: 36px;
+  background: #f2f2f2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart {
+  position: relative;
+  font-weight: bold;
+}
+
+.count {
+  position: absolute;
+  top: -8px;
+  left: -10px;
+  background: green;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* head */
+.search-bar {
+  background: #20b526;
+  padding: 14px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 6px;
+  color: #fff;
+}
+
+.search-left {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+  width: 480px;
+}
+
+.category {
+  border: none;
+  padding: 12px 16px;
+  outline: none;
+  font-weight: 600;
+}
+
+.search-input {
+  border: none;
+  flex: 1;
+  padding: 12px;
+  outline: none;
+}
+
+.search-btn {
+  border: none;
+  background: transparent;
+  padding: 0 16px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.search-right {
+  display: flex;
+  gap: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
